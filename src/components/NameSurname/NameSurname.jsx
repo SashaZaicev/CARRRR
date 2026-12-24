@@ -19,7 +19,7 @@ let Name = (props) => {
                     placeholder='Surname'/>
             </div>
             <div>
-                <button onClick={Check}>Check</button>
+                <button type="submit">Check</button>
             </div>
         </form>
     )
